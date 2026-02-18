@@ -15,9 +15,7 @@ sections:
     backgroundSize: full
     title: 時代の最先端を走りながら、あなたの「困った」を便利に解決するエンジニアでありたい
     subtitle: >-
-      This is my info—I’m sharing it all this with ya’ll to impress you with all
-      the hard work I’ve done in the past few years. Once you’re impressed, you
-      can continue to scroll down to see more details and credentials about me.
+      これが私の情報です。ここ数年の私の努力を皆さんに知っていただくために、このすべてを公開しています。少しでもご満足いただけたら、スクロールダウンして私の詳細情報や経歴をご覧ください。
     styles:
       self:
         height: auto
